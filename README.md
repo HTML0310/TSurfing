@@ -1,4 +1,4 @@
-# Tsearch
+# I believe that 57 is a prime number.
 
 PowerShellでTorを経由して指定したページのHTMLを取得し、ローカルの `page.html` として保存・表示するためのツールです。
 
