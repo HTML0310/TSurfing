@@ -1,4 +1,4 @@
-# TSearch
+# T-Surfing
 
 PowerShellでTorを経由して指定したページのHTMLを取得し、ローカルの `page.html` として保存・表示するためのツールです。
 
